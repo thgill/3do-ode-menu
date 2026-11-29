@@ -1,0 +1,96 @@
+--- a/src/gfx.c
++++ b/src/gfx.c
+@@ -396,0 +397,7 @@
++}
++
++/* Clear the entire current bitmap, including PAL and overscan margins. */
++void gfx_frame_clear_black(void)
++{
++    flush();
++    memset(frame_buffer(), 0, g_sc->sc_NumBitmapBytes);
+--- a/src/odecmd.c
++++ b/src/odecmd.c
+@@ -51,0 +52 @@
++    DIAG_STEP(0x001f, 1);                   /* blue / 1: opening ODE device */
+@@ -54,2 +55,5 @@
+-    for (i = 0; i < 8 && ext_id() != 0; i++)
+-        ode_wait_usec(250000);      /* (a driver that has only just appeared may not answer at once) */
++    DIAG_STEP(0x001f, 2);                   /* blue / 2: first EXT_ID command next */
++    for (i = 0; i < 8 && ext_id() != 0; i++) {
++        DIAG_STEP(0x7c00, 2);               /* red / 2: EXT_ID returned an error */
++        ode_wait_usec(250000);
++    }      /* (a driver that has only just appeared may not answer at once) */
+--- a/src/odeio.c
++++ b/src/odeio.c
+@@ -96,0 +97,4 @@
++#ifdef CROWN_EM256
++    /* CrownArcade replaces the internal drive: the EM256 is external unit 1. */
++    ode_unit = 0;
++#else
+@@ -97,0 +102 @@
++#endif
+--- a/src/common.h
++++ b/src/common.h
+@@ -281,0 +282 @@
++void   gfx_frame_clear_black(void);
+@@ -384,0 +386,7 @@
++void  tool_em256(void);
++#ifdef EM256_HANDOFF_PROBE
++void  em_game_launch_probe(void);
++#ifdef EM256_GAMEBOOT
++int32 em_gameboot_handoff(const void *label);
++#endif
++#endif
+@@ -400,0 +409,3 @@
++
++/* Cached XBUS enumeration: 0 absent, 1 present, -1 inconclusive. */
++int em256_presence(void);
+--- a/src/main.c
++++ b/src/main.c
+@@ -88,0 +89,8 @@
++#ifdef EM256_EARLY_BOOT
++    /* Test04: stop before instance arbitration, ODE, input, audio and save code.
++     * AppStartup must omit both the ODE driver and the script's LaunchMe copy.
++     * Cyan with four white bars means this early program/display path worked. */
++    for (;;)
++        gfx_diag(0x03ff, 4);
++#endif
++
+--- a/src/ui.c
++++ b/src/ui.c
+@@ -201 +201 @@
+-    case T_TOOLS:   return 9;
++    case T_TOOLS:   return 10;
+@@ -808 +808,2 @@
+-    default: return "ODE TEST";
++    case 8: return "ODE TEST";
++    default: return "FZ-EM256 SAVE MANAGER";
+@@ -2164,0 +2166,11 @@
++#ifdef EM256_HANDOFF_PROBE
++    /* Test25 intentionally stops after the disc-change measurement. The old
++     * menu filesystem must not be used once C5 has switched the medium. */
++    if (em256_presence() != 0) {
++        em_game_launch_probe();
++        return;
++    }
++#endif
++    /* Confirmed absence: preserve upstream C5/restart/quiet-wait sequence.
++     * Unknown detection must never opt out of the working EM256 path. */
++    {
+@@ -2178,0 +2191 @@
++    }
+@@ -2409,0 +2423,6 @@
++        /* Recent/Favorites resolve a path without opening its game dialog.
++         * Classify folders here too, before a directory TOC can reach C4. */
++        if ((g_dir.ent[i].flags & TF_DIR) && !dir_classify(i)) {
++            cant_start();
++            return;
++        }
+@@ -3213,0 +3233,3 @@
++    case 8:
++        ode_test();
++        break;
+@@ -3215 +3237,2 @@
+-        ode_test();
++        tool_em256();
++        after_tool(0);

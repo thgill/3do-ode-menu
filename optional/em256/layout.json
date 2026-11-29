@@ -1,0 +1,4691 @@
+{
+  "disc_label": {
+    "record_type": 1,
+    "root_directory_avatar_list": [
+      66
+    ],
+    "root_directory_block_count": 1,
+    "root_directory_block_size": 2048,
+    "root_directory_last_avatar_index": 0,
+    "root_unique_identifier": 1081878515,
+    "volume_block_count": 1177,
+    "volume_block_size": 2048,
+    "volume_commentary": "",
+    "volume_flags": 0,
+    "volume_identifier": "EM256BOOT",
+    "volume_structure_version": 1,
+    "volume_sync_bytes": [
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "volume_unique_identifier": 2627093814
+  },
+  "entries": [
+    {
+      "avatar_list": [
+        0
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 132,
+      "filename": "Disc label",
+      "filename_raw_hex": "44697363206C6162656C00000000000000000000000000000000000000000000",
+      "flags": 6,
+      "gap": 0,
+      "host_path": "Disc label",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "Disc label",
+      "path_components_raw_hex": [
+        "44697363206C6162656C"
+      ],
+      "path_raw_hex": "44697363206C6162656C",
+      "record_data_offset": 135188,
+      "record_file_offset": 135188,
+      "record_size": 72,
+      "start_block": 0,
+      "type": 711746156,
+      "unique_identifier": 2
+    },
+    {
+      "avatar_list": [
+        84
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 24,
+      "filename": "AppStartup",
+      "filename_raw_hex": "4170705374617274757000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "AppStartup",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "AppStartup",
+      "path_components_raw_hex": [
+        "41707053746172747570"
+      ],
+      "path_raw_hex": "41707053746172747570",
+      "record_data_offset": 135260,
+      "record_file_offset": 135260,
+      "record_size": 72,
+      "start_block": 84,
+      "type": 0,
+      "unique_identifier": 3
+    },
+    {
+      "avatar_list": [
+        85
+      ],
+      "block_count": 76,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 153688,
+      "filename": "BannerScreen",
+      "filename_raw_hex": "42616E6E657253637265656E0000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "BannerScreen",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "BannerScreen",
+      "path_components_raw_hex": [
+        "42616E6E657253637265656E"
+      ],
+      "path_raw_hex": "42616E6E657253637265656E",
+      "record_data_offset": 135332,
+      "record_file_offset": 135332,
+      "record_size": 72,
+      "start_block": 85,
+      "type": 0,
+      "unique_identifier": 4
+    },
+    {
+      "avatar_list": [
+        1071
+      ],
+      "block_count": 106,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 215308,
+      "filename": "Menu",
+      "filename_raw_hex": "4D656E7500000000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "Menu",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "Menu",
+      "path_components_raw_hex": [
+        "4D656E75"
+      ],
+      "path_raw_hex": "4D656E75",
+      "record_data_offset": 135404,
+      "record_file_offset": 135404,
+      "record_size": 72,
+      "start_block": 1071,
+      "type": 0,
+      "unique_identifier": 5
+    },
+    {
+      "avatar_list": [
+        260
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 4258,
+      "filename": "OFL.txt",
+      "filename_raw_hex": "4F464C2E74787400000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "OFL.txt",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "OFL.txt",
+      "path_components_raw_hex": [
+        "4F464C2E747874"
+      ],
+      "path_raw_hex": "4F464C2E747874",
+      "record_data_offset": 135476,
+      "record_file_offset": 135476,
+      "record_size": 72,
+      "start_block": 260,
+      "type": 1954051104,
+      "unique_identifier": 6
+    },
+    {
+      "avatar_list": [
+        263
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1493,
+      "filename": "SPLEEN-LICENSE.txt",
+      "filename_raw_hex": "53504C45454E2D4C4943454E53452E7478740000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "SPLEEN-LICENSE.txt",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "SPLEEN-LICENSE.txt",
+      "path_components_raw_hex": [
+        "53504C45454E2D4C4943454E53452E747874"
+      ],
+      "path_raw_hex": "53504C45454E2D4C4943454E53452E747874",
+      "record_data_offset": 135548,
+      "record_file_offset": 135548,
+      "record_size": 72,
+      "start_block": 263,
+      "type": 1954051104,
+      "unique_identifier": 7
+    },
+    {
+      "avatar_list": [
+        67
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "System",
+      "filename_raw_hex": "53797374656D0000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System",
+      "path_components_raw_hex": [
+        "53797374656D"
+      ],
+      "path_raw_hex": "53797374656D",
+      "record_data_offset": 135620,
+      "record_file_offset": 135620,
+      "record_size": 72,
+      "start_block": 67,
+      "type": 711223666,
+      "unique_identifier": 8
+    },
+    {
+      "avatar_list": [
+        68
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Audio",
+      "filename_raw_hex": "417564696F000000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Audio",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Audio",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F",
+      "record_data_offset": 137236,
+      "record_file_offset": 137236,
+      "record_size": 72,
+      "start_block": 68,
+      "type": 711223666,
+      "unique_identifier": 9
+    },
+    {
+      "avatar_list": [
+        69
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 6144,
+      "filename": "dsp",
+      "filename_raw_hex": "6473700000000000000000000000000000000000000000000000000000000000",
+      "flags": 3221225479,
+      "gap": 0,
+      "host_path": "System/Audio/dsp",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F647370",
+      "record_data_offset": 139284,
+      "record_file_offset": 139284,
+      "record_size": 72,
+      "start_block": 69,
+      "type": 711223666,
+      "unique_identifier": 10
+    },
+    {
+      "avatar_list": [
+        264
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 426,
+      "filename": "add.dsp",
+      "filename_raw_hex": "6164642E64737000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/add.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/add.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6164642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6164642E647370",
+      "record_data_offset": 141332,
+      "record_file_offset": 141332,
+      "record_size": 72,
+      "start_block": 264,
+      "type": 1685286944,
+      "unique_identifier": 11
+    },
+    {
+      "avatar_list": [
+        265
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2126,
+      "filename": "adpcmduck22s.dsp",
+      "filename_raw_hex": "616470636D6475636B3232732E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/adpcmduck22s.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/adpcmduck22s.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "616470636D6475636B3232732E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F616470636D6475636B3232732E647370",
+      "record_data_offset": 141404,
+      "record_file_offset": 141404,
+      "record_size": 72,
+      "start_block": 265,
+      "type": 1685286944,
+      "unique_identifier": 12
+    },
+    {
+      "avatar_list": [
+        267
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 954,
+      "filename": "adpcmhalfmono.dsp",
+      "filename_raw_hex": "616470636D68616C666D6F6E6F2E647370000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/adpcmhalfmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/adpcmhalfmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "616470636D68616C666D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F616470636D68616C666D6F6E6F2E647370",
+      "record_data_offset": 141476,
+      "record_file_offset": 141476,
+      "record_size": 72,
+      "start_block": 267,
+      "type": 1685286944,
+      "unique_identifier": 13
+    },
+    {
+      "avatar_list": [
+        268
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 804,
+      "filename": "adpcmmono.dsp",
+      "filename_raw_hex": "616470636D6D6F6E6F2E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/adpcmmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/adpcmmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "616470636D6D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F616470636D6D6F6E6F2E647370",
+      "record_data_offset": 141548,
+      "record_file_offset": 141548,
+      "record_size": 72,
+      "start_block": 268,
+      "type": 1685286944,
+      "unique_identifier": 14
+    },
+    {
+      "avatar_list": [
+        269
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1162,
+      "filename": "adpcmvarmono.dsp",
+      "filename_raw_hex": "616470636D7661726D6F6E6F2E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/adpcmvarmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/adpcmvarmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "616470636D7661726D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F616470636D7661726D6F6E6F2E647370",
+      "record_data_offset": 141620,
+      "record_file_offset": 141620,
+      "record_size": 72,
+      "start_block": 269,
+      "type": 1685286944,
+      "unique_identifier": 15
+    },
+    {
+      "avatar_list": [
+        270
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 210,
+      "filename": "benchmark.dsp",
+      "filename_raw_hex": "62656E63686D61726B2E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/benchmark.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/benchmark.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "62656E63686D61726B2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F62656E63686D61726B2E647370",
+      "record_data_offset": 141692,
+      "record_file_offset": 141692,
+      "record_size": 72,
+      "start_block": 270,
+      "type": 1685286944,
+      "unique_identifier": 16
+    },
+    {
+      "avatar_list": [
+        271
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 872,
+      "filename": "dcsqxdhalfmono.dsp",
+      "filename_raw_hex": "64637371786468616C666D6F6E6F2E6473700000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/dcsqxdhalfmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/dcsqxdhalfmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64637371786468616C666D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64637371786468616C666D6F6E6F2E647370",
+      "record_data_offset": 141764,
+      "record_file_offset": 141764,
+      "record_size": 72,
+      "start_block": 271,
+      "type": 1685286944,
+      "unique_identifier": 17
+    },
+    {
+      "avatar_list": [
+        272
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1220,
+      "filename": "dcsqxdhalfstereo.dsp",
+      "filename_raw_hex": "64637371786468616C6673746572656F2E647370000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/dcsqxdhalfstereo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/dcsqxdhalfstereo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64637371786468616C6673746572656F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64637371786468616C6673746572656F2E647370",
+      "record_data_offset": 141836,
+      "record_file_offset": 141836,
+      "record_size": 72,
+      "start_block": 272,
+      "type": 1685286944,
+      "unique_identifier": 18
+    },
+    {
+      "avatar_list": [
+        273
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 756,
+      "filename": "dcsqxdmono.dsp",
+      "filename_raw_hex": "6463737178646D6F6E6F2E647370000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/dcsqxdmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/dcsqxdmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6463737178646D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6463737178646D6F6E6F2E647370",
+      "record_data_offset": 141908,
+      "record_file_offset": 141908,
+      "record_size": 72,
+      "start_block": 273,
+      "type": 1685286944,
+      "unique_identifier": 19
+    },
+    {
+      "avatar_list": [
+        274
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 916,
+      "filename": "dcsqxdstereo.dsp",
+      "filename_raw_hex": "64637371786473746572656F2E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/dcsqxdstereo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/dcsqxdstereo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64637371786473746572656F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64637371786473746572656F2E647370",
+      "record_data_offset": 141980,
+      "record_file_offset": 141980,
+      "record_size": 72,
+      "start_block": 274,
+      "type": 1685286944,
+      "unique_identifier": 20
+    },
+    {
+      "avatar_list": [
+        275
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1078,
+      "filename": "dcsqxdvarmono.dsp",
+      "filename_raw_hex": "6463737178647661726D6F6E6F2E647370000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/dcsqxdvarmono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/dcsqxdvarmono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6463737178647661726D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6463737178647661726D6F6E6F2E647370",
+      "record_data_offset": 142052,
+      "record_file_offset": 142052,
+      "record_size": 72,
+      "start_block": 275,
+      "type": 1685286944,
+      "unique_identifier": 21
+    },
+    {
+      "avatar_list": [
+        276
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 868,
+      "filename": "decodeadpcm.dsp",
+      "filename_raw_hex": "6465636F6465616470636D2E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/decodeadpcm.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/decodeadpcm.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6465636F6465616470636D2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6465636F6465616470636D2E647370",
+      "record_data_offset": 142124,
+      "record_file_offset": 142124,
+      "record_size": 72,
+      "start_block": 276,
+      "type": 1685286944,
+      "unique_identifier": 22
+    },
+    {
+      "avatar_list": [
+        277
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 784,
+      "filename": "deemphcd.dsp",
+      "filename_raw_hex": "6465656D706863642E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/deemphcd.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/deemphcd.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6465656D706863642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6465656D706863642E647370",
+      "record_data_offset": 142196,
+      "record_file_offset": 142196,
+      "record_size": 72,
+      "start_block": 277,
+      "type": 1685286944,
+      "unique_identifier": 23
+    },
+    {
+      "avatar_list": [
+        278
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 810,
+      "filename": "delay1tap.dsp",
+      "filename_raw_hex": "64656C6179317461702E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/delay1tap.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/delay1tap.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64656C6179317461702E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64656C6179317461702E647370",
+      "record_data_offset": 142268,
+      "record_file_offset": 142268,
+      "record_size": 72,
+      "start_block": 278,
+      "type": 1685286944,
+      "unique_identifier": 24
+    },
+    {
+      "avatar_list": [
+        279
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 284,
+      "filename": "delaymono.dsp",
+      "filename_raw_hex": "64656C61796D6F6E6F2E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/delaymono.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/delaymono.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64656C61796D6F6E6F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64656C61796D6F6E6F2E647370",
+      "record_data_offset": 142340,
+      "record_file_offset": 142340,
+      "record_size": 72,
+      "start_block": 279,
+      "type": 1685286944,
+      "unique_identifier": 25
+    },
+    {
+      "avatar_list": [
+        280
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 338,
+      "filename": "delaystereo.dsp",
+      "filename_raw_hex": "64656C617973746572656F2E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/delaystereo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/delaystereo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "64656C617973746572656F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F64656C617973746572656F2E647370",
+      "record_data_offset": 142412,
+      "record_file_offset": 142412,
+      "record_size": 72,
+      "start_block": 280,
+      "type": 1685286944,
+      "unique_identifier": 26
+    },
+    {
+      "avatar_list": [
+        281
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 336,
+      "filename": "directin.dsp",
+      "filename_raw_hex": "646972656374696E2E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/directin.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/directin.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "646972656374696E2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F646972656374696E2E647370",
+      "record_data_offset": 142484,
+      "record_file_offset": 142484,
+      "record_size": 72,
+      "start_block": 281,
+      "type": 1685286944,
+      "unique_identifier": 27
+    },
+    {
+      "avatar_list": [
+        282
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 260,
+      "filename": "directout.dsp",
+      "filename_raw_hex": "6469726563746F75742E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/directout.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/directout.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6469726563746F75742E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6469726563746F75742E647370",
+      "record_data_offset": 142556,
+      "record_file_offset": 142556,
+      "record_size": 72,
+      "start_block": 282,
+      "type": 1685286944,
+      "unique_identifier": 28
+    },
+    {
+      "avatar_list": [
+        283
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 682,
+      "filename": "envelope.dsp",
+      "filename_raw_hex": "656E76656C6F70652E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/envelope.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/envelope.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "656E76656C6F70652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F656E76656C6F70652E647370",
+      "record_data_offset": 142628,
+      "record_file_offset": 142628,
+      "record_size": 72,
+      "start_block": 283,
+      "type": 1685286944,
+      "unique_identifier": 29
+    },
+    {
+      "avatar_list": [
+        284
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 454,
+      "filename": "envfollower.dsp",
+      "filename_raw_hex": "656E76666F6C6C6F7765722E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/envfollower.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/envfollower.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "656E76666F6C6C6F7765722E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F656E76666F6C6C6F7765722E647370",
+      "record_data_offset": 142700,
+      "record_file_offset": 142700,
+      "record_size": 72,
+      "start_block": 284,
+      "type": 1685286944,
+      "unique_identifier": 30
+    },
+    {
+      "avatar_list": [
+        285
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1484,
+      "filename": "ezflix225.dsp",
+      "filename_raw_hex": "657A666C69783232352E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/ezflix225.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/ezflix225.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "657A666C69783232352E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F657A666C69783232352E647370",
+      "record_data_offset": 142772,
+      "record_file_offset": 142772,
+      "record_size": 72,
+      "start_block": 285,
+      "type": 1685286944,
+      "unique_identifier": 31
+    },
+    {
+      "avatar_list": [
+        286
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 706,
+      "filename": "filterednoise.dsp",
+      "filename_raw_hex": "66696C74657265646E6F6973652E647370000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/filterednoise.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/filterednoise.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "66696C74657265646E6F6973652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F66696C74657265646E6F6973652E647370",
+      "record_data_offset": 142844,
+      "record_file_offset": 142844,
+      "record_size": 72,
+      "start_block": 286,
+      "type": 1685286944,
+      "unique_identifier": 32
+    },
+    {
+      "avatar_list": [
+        287
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 542,
+      "filename": "fixedmono8.dsp",
+      "filename_raw_hex": "66697865646D6F6E6F382E647370000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/fixedmono8.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/fixedmono8.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "66697865646D6F6E6F382E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F66697865646D6F6E6F382E647370",
+      "record_data_offset": 142916,
+      "record_file_offset": 142916,
+      "record_size": 72,
+      "start_block": 287,
+      "type": 1685286944,
+      "unique_identifier": 33
+    },
+    {
+      "avatar_list": [
+        288
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 372,
+      "filename": "fixedmonosample.dsp",
+      "filename_raw_hex": "66697865646D6F6E6F73616D706C652E64737000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/fixedmonosample.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/fixedmonosample.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "66697865646D6F6E6F73616D706C652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F66697865646D6F6E6F73616D706C652E647370",
+      "record_data_offset": 142988,
+      "record_file_offset": 142988,
+      "record_size": 72,
+      "start_block": 288,
+      "type": 1685286944,
+      "unique_identifier": 34
+    },
+    {
+      "avatar_list": [
+        289
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 602,
+      "filename": "fixedstereo16swap.dsp",
+      "filename_raw_hex": "666978656473746572656F3136737761702E6473700000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/fixedstereo16swap.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/fixedstereo16swap.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "666978656473746572656F3136737761702E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F666978656473746572656F3136737761702E647370",
+      "record_data_offset": 143060,
+      "record_file_offset": 143060,
+      "record_size": 72,
+      "start_block": 289,
+      "type": 1685286944,
+      "unique_identifier": 35
+    },
+    {
+      "avatar_list": [
+        290
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 478,
+      "filename": "fixedstereo8.dsp",
+      "filename_raw_hex": "666978656473746572656F382E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/fixedstereo8.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/fixedstereo8.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "666978656473746572656F382E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F666978656473746572656F382E647370",
+      "record_data_offset": 143132,
+      "record_file_offset": 143132,
+      "record_size": 72,
+      "start_block": 290,
+      "type": 1685286944,
+      "unique_identifier": 36
+    },
+    {
+      "avatar_list": [
+        291
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 474,
+      "filename": "fixedstereosample.dsp",
+      "filename_raw_hex": "666978656473746572656F73616D706C652E6473700000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/fixedstereosample.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/fixedstereosample.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "666978656473746572656F73616D706C652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F666978656473746572656F73616D706C652E647370",
+      "record_data_offset": 143204,
+      "record_file_offset": 143204,
+      "record_size": 72,
+      "start_block": 291,
+      "type": 1685286944,
+      "unique_identifier": 37
+    },
+    {
+      "avatar_list": [
+        292
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 706,
+      "filename": "halfmono8.dsp",
+      "filename_raw_hex": "68616C666D6F6E6F382E64737000000000000000000000000000000000000000",
+      "flags": 1073741826,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/halfmono8.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/halfmono8.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "68616C666D6F6E6F382E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F68616C666D6F6E6F382E647370",
+      "record_data_offset": 143276,
+      "record_file_offset": 143276,
+      "record_size": 72,
+      "start_block": 292,
+      "type": 1685286944,
+      "unique_identifier": 38
+    },
+    {
+      "avatar_list": [
+        293
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 560,
+      "filename": "halfmonosample.dsp",
+      "filename_raw_hex": "68616C666D6F6E6F73616D706C652E6473700000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/halfmonosample.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/halfmonosample.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "68616C666D6F6E6F73616D706C652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F68616C666D6F6E6F73616D706C652E647370",
+      "record_data_offset": 143380,
+      "record_file_offset": 143380,
+      "record_size": 72,
+      "start_block": 293,
+      "type": 1685286944,
+      "unique_identifier": 39
+    },
+    {
+      "avatar_list": [
+        294
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 724,
+      "filename": "halfstereo8.dsp",
+      "filename_raw_hex": "68616C6673746572656F382E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/halfstereo8.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/halfstereo8.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "68616C6673746572656F382E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F68616C6673746572656F382E647370",
+      "record_data_offset": 143452,
+      "record_file_offset": 143452,
+      "record_size": 72,
+      "start_block": 294,
+      "type": 1685286944,
+      "unique_identifier": 40
+    },
+    {
+      "avatar_list": [
+        295
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 788,
+      "filename": "halfstereosample.dsp",
+      "filename_raw_hex": "68616C6673746572656F73616D706C652E647370000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/halfstereosample.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/halfstereosample.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "68616C6673746572656F73616D706C652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F68616C6673746572656F73616D706C652E647370",
+      "record_data_offset": 143524,
+      "record_file_offset": 143524,
+      "record_size": 72,
+      "start_block": 295,
+      "type": 1685286944,
+      "unique_identifier": 41
+    },
+    {
+      "avatar_list": [
+        296
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 542,
+      "filename": "head.dsp",
+      "filename_raw_hex": "686561642E647370000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/head.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/head.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "686561642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F686561642E647370",
+      "record_data_offset": 143596,
+      "record_file_offset": 143596,
+      "record_size": 72,
+      "start_block": 296,
+      "type": 1685286944,
+      "unique_identifier": 42
+    },
+    {
+      "avatar_list": [
+        297
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 518,
+      "filename": "impulse.dsp",
+      "filename_raw_hex": "696D70756C73652E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/impulse.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/impulse.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "696D70756C73652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F696D70756C73652E647370",
+      "record_data_offset": 143668,
+      "record_file_offset": 143668,
+      "record_size": 72,
+      "start_block": 297,
+      "type": 1685286944,
+      "unique_identifier": 43
+    },
+    {
+      "avatar_list": [
+        298
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 500,
+      "filename": "maximum.dsp",
+      "filename_raw_hex": "6D6178696D756D2E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/maximum.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/maximum.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D6178696D756D2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D6178696D756D2E647370",
+      "record_data_offset": 143740,
+      "record_file_offset": 143740,
+      "record_size": 72,
+      "start_block": 298,
+      "type": 1685286944,
+      "unique_identifier": 44
+    },
+    {
+      "avatar_list": [
+        299
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 500,
+      "filename": "minimum.dsp",
+      "filename_raw_hex": "6D696E696D756D2E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/minimum.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/minimum.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D696E696D756D2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D696E696D756D2E647370",
+      "record_data_offset": 143812,
+      "record_file_offset": 143812,
+      "record_size": 72,
+      "start_block": 299,
+      "type": 1685286944,
+      "unique_identifier": 45
+    },
+    {
+      "avatar_list": [
+        300
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 3452,
+      "filename": "mixer12x2.dsp",
+      "filename_raw_hex": "6D69786572313278322E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/mixer12x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/mixer12x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D69786572313278322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D69786572313278322E647370",
+      "record_data_offset": 143884,
+      "record_file_offset": 143884,
+      "record_size": 72,
+      "start_block": 300,
+      "type": 1685286944,
+      "unique_identifier": 46
+    },
+    {
+      "avatar_list": [
+        302
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 724,
+      "filename": "mixer2x2.dsp",
+      "filename_raw_hex": "6D697865723278322E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/mixer2x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/mixer2x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D697865723278322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D697865723278322E647370",
+      "record_data_offset": 143956,
+      "record_file_offset": 143956,
+      "record_size": 72,
+      "start_block": 302,
+      "type": 1685286944,
+      "unique_identifier": 47
+    },
+    {
+      "avatar_list": [
+        303
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1268,
+      "filename": "mixer4x2.dsp",
+      "filename_raw_hex": "6D697865723478322E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/mixer4x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/mixer4x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D697865723478322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D697865723478322E647370",
+      "record_data_offset": 144028,
+      "record_file_offset": 144028,
+      "record_size": 72,
+      "start_block": 303,
+      "type": 1685286944,
+      "unique_identifier": 48
+    },
+    {
+      "avatar_list": [
+        304
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2356,
+      "filename": "mixer8x2.dsp",
+      "filename_raw_hex": "6D697865723878322E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/mixer8x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/mixer8x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D697865723878322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D697865723878322E647370",
+      "record_data_offset": 144100,
+      "record_file_offset": 144100,
+      "record_size": 72,
+      "start_block": 304,
+      "type": 1685286944,
+      "unique_identifier": 49
+    },
+    {
+      "avatar_list": [
+        306
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2476,
+      "filename": "mixer8x2amp.dsp",
+      "filename_raw_hex": "6D69786572387832616D702E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/mixer8x2amp.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/mixer8x2amp.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D69786572387832616D702E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D69786572387832616D702E647370",
+      "record_data_offset": 144172,
+      "record_file_offset": 144172,
+      "record_size": 72,
+      "start_block": 306,
+      "type": 1685286944,
+      "unique_identifier": 50
+    },
+    {
+      "avatar_list": [
+        308
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 242,
+      "filename": "monitor.dsp",
+      "filename_raw_hex": "6D6F6E69746F722E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/monitor.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/monitor.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D6F6E69746F722E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D6F6E69746F722E647370",
+      "record_data_offset": 144244,
+      "record_file_offset": 144244,
+      "record_size": 72,
+      "start_block": 308,
+      "type": 1685286944,
+      "unique_identifier": 51
+    },
+    {
+      "avatar_list": [
+        309
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 430,
+      "filename": "multiply.dsp",
+      "filename_raw_hex": "6D756C7469706C792E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/multiply.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/multiply.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6D756C7469706C792E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6D756C7469706C792E647370",
+      "record_data_offset": 144316,
+      "record_file_offset": 144316,
+      "record_size": 72,
+      "start_block": 309,
+      "type": 1685286944,
+      "unique_identifier": 52
+    },
+    {
+      "avatar_list": [
+        310
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 324,
+      "filename": "noise.dsp",
+      "filename_raw_hex": "6E6F6973652E6473700000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/noise.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/noise.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6E6F6973652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6E6F6973652E647370",
+      "record_data_offset": 144388,
+      "record_file_offset": 144388,
+      "record_size": 72,
+      "start_block": 310,
+      "type": 1685286944,
+      "unique_identifier": 53
+    },
+    {
+      "avatar_list": [
+        311
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 280,
+      "filename": "oscupdownfp.dsp",
+      "filename_raw_hex": "6F73637570646F776E66702E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/oscupdownfp.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/oscupdownfp.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "6F73637570646F776E66702E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F6F73637570646F776E66702E647370",
+      "record_data_offset": 144460,
+      "record_file_offset": 144460,
+      "record_size": 72,
+      "start_block": 311,
+      "type": 1685286944,
+      "unique_identifier": 54
+    },
+    {
+      "avatar_list": [
+        312
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 358,
+      "filename": "probe.dsp",
+      "filename_raw_hex": "70726F62652E6473700000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/probe.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/probe.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "70726F62652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F70726F62652E647370",
+      "record_data_offset": 144532,
+      "record_file_offset": 144532,
+      "record_size": 72,
+      "start_block": 312,
+      "type": 1685286944,
+      "unique_identifier": 55
+    },
+    {
+      "avatar_list": [
+        313
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 630,
+      "filename": "pulse.dsp",
+      "filename_raw_hex": "70756C73652E6473700000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/pulse.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/pulse.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "70756C73652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F70756C73652E647370",
+      "record_data_offset": 144604,
+      "record_file_offset": 144604,
+      "record_size": 72,
+      "start_block": 313,
+      "type": 1685286944,
+      "unique_identifier": 56
+    },
+    {
+      "avatar_list": [
+        314
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 698,
+      "filename": "pulse_lfo.dsp",
+      "filename_raw_hex": "70756C73655F6C666F2E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/pulse_lfo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/pulse_lfo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "70756C73655F6C666F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F70756C73655F6C666F2E647370",
+      "record_data_offset": 144676,
+      "record_file_offset": 144676,
+      "record_size": 72,
+      "start_block": 314,
+      "type": 1685286944,
+      "unique_identifier": 57
+    },
+    {
+      "avatar_list": [
+        315
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 964,
+      "filename": "pulser.dsp",
+      "filename_raw_hex": "70756C7365722E64737000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/pulser.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/pulser.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "70756C7365722E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F70756C7365722E647370",
+      "record_data_offset": 144748,
+      "record_file_offset": 144748,
+      "record_size": 72,
+      "start_block": 315,
+      "type": 1685286944,
+      "unique_identifier": 58
+    },
+    {
+      "avatar_list": [
+        316
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 552,
+      "filename": "randomhold.dsp",
+      "filename_raw_hex": "72616E646F6D686F6C642E647370000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/randomhold.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/randomhold.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "72616E646F6D686F6C642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F72616E646F6D686F6C642E647370",
+      "record_data_offset": 144820,
+      "record_file_offset": 144820,
+      "record_size": 72,
+      "start_block": 316,
+      "type": 1685286944,
+      "unique_identifier": 59
+    },
+    {
+      "avatar_list": [
+        317
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 648,
+      "filename": "rednoise.dsp",
+      "filename_raw_hex": "7265646E6F6973652E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/rednoise.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/rednoise.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7265646E6F6973652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7265646E6F6973652E647370",
+      "record_data_offset": 144892,
+      "record_file_offset": 144892,
+      "record_size": 72,
+      "start_block": 317,
+      "type": 1685286944,
+      "unique_identifier": 60
+    },
+    {
+      "avatar_list": [
+        318
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 436,
+      "filename": "romhead.dsp",
+      "filename_raw_hex": "726F6D686561642E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/romhead.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/romhead.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "726F6D686561642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F726F6D686561642E647370",
+      "record_data_offset": 144964,
+      "record_file_offset": 144964,
+      "record_size": 72,
+      "start_block": 318,
+      "type": 1685286944,
+      "unique_identifier": 61
+    },
+    {
+      "avatar_list": [
+        319
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 474,
+      "filename": "romtail.dsp",
+      "filename_raw_hex": "726F6D7461696C2E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/romtail.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/romtail.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "726F6D7461696C2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F726F6D7461696C2E647370",
+      "record_data_offset": 145036,
+      "record_file_offset": 145036,
+      "record_size": 72,
+      "start_block": 319,
+      "type": 1685286944,
+      "unique_identifier": 62
+    },
+    {
+      "avatar_list": [
+        320
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 566,
+      "filename": "sampler.dsp",
+      "filename_raw_hex": "73616D706C65722E647370000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sampler.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sampler.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73616D706C65722E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73616D706C65722E647370",
+      "record_data_offset": 145108,
+      "record_file_offset": 145108,
+      "record_size": 72,
+      "start_block": 320,
+      "type": 1685286944,
+      "unique_identifier": 63
+    },
+    {
+      "avatar_list": [
+        321
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2304,
+      "filename": "sampler3d.dsp",
+      "filename_raw_hex": "73616D706C657233642E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sampler3d.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sampler3d.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73616D706C657233642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73616D706C657233642E647370",
+      "record_data_offset": 145180,
+      "record_file_offset": 145180,
+      "record_size": 72,
+      "start_block": 321,
+      "type": 1685286944,
+      "unique_identifier": 64
+    },
+    {
+      "avatar_list": [
+        323
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1060,
+      "filename": "samplerenv.dsp",
+      "filename_raw_hex": "73616D706C6572656E762E647370000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/samplerenv.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/samplerenv.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73616D706C6572656E762E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73616D706C6572656E762E647370",
+      "record_data_offset": 145252,
+      "record_file_offset": 145252,
+      "record_size": 72,
+      "start_block": 323,
+      "type": 1685286944,
+      "unique_identifier": 65
+    },
+    {
+      "avatar_list": [
+        324
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 800,
+      "filename": "samplermod.dsp",
+      "filename_raw_hex": "73616D706C65726D6F642E647370000000000000000000000000000000000000",
+      "flags": 1073741826,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/samplermod.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/samplermod.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73616D706C65726D6F642E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73616D706C65726D6F642E647370",
+      "record_data_offset": 145324,
+      "record_file_offset": 145324,
+      "record_size": 72,
+      "start_block": 324,
+      "type": 1685286944,
+      "unique_identifier": 66
+    },
+    {
+      "avatar_list": [
+        325
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1082,
+      "filename": "sawenv.dsp",
+      "filename_raw_hex": "736177656E762E64737000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sawenv.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sawenv.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "736177656E762E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F736177656E762E647370",
+      "record_data_offset": 145428,
+      "record_file_offset": 145428,
+      "record_size": 72,
+      "start_block": 325,
+      "type": 1685286944,
+      "unique_identifier": 67
+    },
+    {
+      "avatar_list": [
+        326
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2416,
+      "filename": "sawenvsvfenv.dsp",
+      "filename_raw_hex": "736177656E76737666656E762E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sawenvsvfenv.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sawenvsvfenv.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "736177656E76737666656E762E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F736177656E76737666656E762E647370",
+      "record_data_offset": 145500,
+      "record_file_offset": 145500,
+      "record_size": 72,
+      "start_block": 326,
+      "type": 1685286944,
+      "unique_identifier": 68
+    },
+    {
+      "avatar_list": [
+        328
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1020,
+      "filename": "sawfilterednoise.dsp",
+      "filename_raw_hex": "73617766696C74657265646E6F6973652E647370000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sawfilterednoise.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sawfilterednoise.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73617766696C74657265646E6F6973652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73617766696C74657265646E6F6973652E647370",
+      "record_data_offset": 145572,
+      "record_file_offset": 145572,
+      "record_size": 72,
+      "start_block": 328,
+      "type": 1685286944,
+      "unique_identifier": 69
+    },
+    {
+      "avatar_list": [
+        329
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1330,
+      "filename": "sawfilteredsaw.dsp",
+      "filename_raw_hex": "73617766696C74657265647361772E6473700000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sawfilteredsaw.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sawfilteredsaw.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73617766696C74657265647361772E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73617766696C74657265647361772E647370",
+      "record_data_offset": 145644,
+      "record_file_offset": 145644,
+      "record_size": 72,
+      "start_block": 329,
+      "type": 1685286944,
+      "unique_identifier": 70
+    },
+    {
+      "avatar_list": [
+        330
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 480,
+      "filename": "sawtooth.dsp",
+      "filename_raw_hex": "736177746F6F74682E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/sawtooth.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/sawtooth.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "736177746F6F74682E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F736177746F6F74682E647370",
+      "record_data_offset": 145716,
+      "record_file_offset": 145716,
+      "record_size": 72,
+      "start_block": 330,
+      "type": 1685286944,
+      "unique_identifier": 71
+    },
+    {
+      "avatar_list": [
+        331
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 306,
+      "filename": "splitexec.dsp",
+      "filename_raw_hex": "73706C6974657865632E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/splitexec.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/splitexec.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73706C6974657865632E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73706C6974657865632E647370",
+      "record_data_offset": 145788,
+      "record_file_offset": 145788,
+      "record_size": 72,
+      "start_block": 331,
+      "type": 1685286944,
+      "unique_identifier": 72
+    },
+    {
+      "avatar_list": [
+        332
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 516,
+      "filename": "square.dsp",
+      "filename_raw_hex": "7371756172652E64737000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/square.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/square.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7371756172652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7371756172652E647370",
+      "record_data_offset": 145860,
+      "record_file_offset": 145860,
+      "record_size": 72,
+      "start_block": 332,
+      "type": 1685286944,
+      "unique_identifier": 73
+    },
+    {
+      "avatar_list": [
+        333
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 572,
+      "filename": "square_lfo.dsp",
+      "filename_raw_hex": "7371756172655F6C666F2E647370000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/square_lfo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/square_lfo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7371756172655F6C666F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7371756172655F6C666F2E647370",
+      "record_data_offset": 145932,
+      "record_file_offset": 145932,
+      "record_size": 72,
+      "start_block": 333,
+      "type": 1685286944,
+      "unique_identifier": 74
+    },
+    {
+      "avatar_list": [
+        334
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 816,
+      "filename": "submixer2x2.dsp",
+      "filename_raw_hex": "7375626D697865723278322E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/submixer2x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/submixer2x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7375626D697865723278322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7375626D697865723278322E647370",
+      "record_data_offset": 146004,
+      "record_file_offset": 146004,
+      "record_size": 72,
+      "start_block": 334,
+      "type": 1685286944,
+      "unique_identifier": 75
+    },
+    {
+      "avatar_list": [
+        335
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1360,
+      "filename": "submixer4x2.dsp",
+      "filename_raw_hex": "7375626D697865723478322E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/submixer4x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/submixer4x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7375626D697865723478322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7375626D697865723478322E647370",
+      "record_data_offset": 146076,
+      "record_file_offset": 146076,
+      "record_size": 72,
+      "start_block": 335,
+      "type": 1685286944,
+      "unique_identifier": 76
+    },
+    {
+      "avatar_list": [
+        336
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2448,
+      "filename": "submixer8x2.dsp",
+      "filename_raw_hex": "7375626D697865723878322E6473700000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/submixer8x2.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/submixer8x2.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7375626D697865723878322E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7375626D697865723878322E647370",
+      "record_data_offset": 146148,
+      "record_file_offset": 146148,
+      "record_size": 72,
+      "start_block": 336,
+      "type": 1685286944,
+      "unique_identifier": 77
+    },
+    {
+      "avatar_list": [
+        338
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 430,
+      "filename": "subtract.dsp",
+      "filename_raw_hex": "73756274726163742E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/subtract.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/subtract.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "73756274726163742E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F73756274726163742E647370",
+      "record_data_offset": 146220,
+      "record_file_offset": 146220,
+      "record_size": 72,
+      "start_block": 338,
+      "type": 1685286944,
+      "unique_identifier": 78
+    },
+    {
+      "avatar_list": [
+        339
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 732,
+      "filename": "svfilter.dsp",
+      "filename_raw_hex": "737666696C7465722E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/svfilter.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/svfilter.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "737666696C7465722E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F737666696C7465722E647370",
+      "record_data_offset": 146292,
+      "record_file_offset": 146292,
+      "record_size": 72,
+      "start_block": 339,
+      "type": 1685286944,
+      "unique_identifier": 79
+    },
+    {
+      "avatar_list": [
+        340
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 436,
+      "filename": "tail.dsp",
+      "filename_raw_hex": "7461696C2E647370000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/tail.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/tail.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7461696C2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7461696C2E647370",
+      "record_data_offset": 146364,
+      "record_file_offset": 146364,
+      "record_size": 72,
+      "start_block": 340,
+      "type": 1685286944,
+      "unique_identifier": 80
+    },
+    {
+      "avatar_list": [
+        341
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 258,
+      "filename": "tapoutput.dsp",
+      "filename_raw_hex": "7461706F75747075742E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/tapoutput.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/tapoutput.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7461706F75747075742E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7461706F75747075742E647370",
+      "record_data_offset": 146436,
+      "record_file_offset": 146436,
+      "record_size": 72,
+      "start_block": 341,
+      "type": 1685286944,
+      "unique_identifier": 81
+    },
+    {
+      "avatar_list": [
+        342
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 540,
+      "filename": "timesplus.dsp",
+      "filename_raw_hex": "74696D6573706C75732E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/timesplus.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/timesplus.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "74696D6573706C75732E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F74696D6573706C75732E647370",
+      "record_data_offset": 146508,
+      "record_file_offset": 146508,
+      "record_size": 72,
+      "start_block": 342,
+      "type": 1685286944,
+      "unique_identifier": 82
+    },
+    {
+      "avatar_list": [
+        343
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 554,
+      "filename": "triangle.dsp",
+      "filename_raw_hex": "747269616E676C652E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/triangle.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/triangle.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "747269616E676C652E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F747269616E676C652E647370",
+      "record_data_offset": 146580,
+      "record_file_offset": 146580,
+      "record_size": 72,
+      "start_block": 343,
+      "type": 1685286944,
+      "unique_identifier": 83
+    },
+    {
+      "avatar_list": [
+        344
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 588,
+      "filename": "triangle_lfo.dsp",
+      "filename_raw_hex": "747269616E676C655F6C666F2E64737000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/triangle_lfo.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/triangle_lfo.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "747269616E676C655F6C666F2E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F747269616E676C655F6C666F2E647370",
+      "record_data_offset": 146652,
+      "record_file_offset": 146652,
+      "record_size": 72,
+      "start_block": 344,
+      "type": 1685286944,
+      "unique_identifier": 84
+    },
+    {
+      "avatar_list": [
+        345
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 680,
+      "filename": "varmono16.dsp",
+      "filename_raw_hex": "7661726D6F6E6F31362E64737000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/varmono16.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/varmono16.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7661726D6F6E6F31362E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7661726D6F6E6F31362E647370",
+      "record_data_offset": 146724,
+      "record_file_offset": 146724,
+      "record_size": 72,
+      "start_block": 345,
+      "type": 1685286944,
+      "unique_identifier": 85
+    },
+    {
+      "avatar_list": [
+        346
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 872,
+      "filename": "varmono8.dsp",
+      "filename_raw_hex": "7661726D6F6E6F382E6473700000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/varmono8.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/varmono8.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7661726D6F6E6F382E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7661726D6F6E6F382E647370",
+      "record_data_offset": 146796,
+      "record_file_offset": 146796,
+      "record_size": 72,
+      "start_block": 346,
+      "type": 1685286944,
+      "unique_identifier": 86
+    },
+    {
+      "avatar_list": [
+        347
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 888,
+      "filename": "varmono8_s.dsp",
+      "filename_raw_hex": "7661726D6F6E6F385F732E647370000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Audio/dsp/varmono8_s.dsp",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Audio/dsp/varmono8_s.dsp",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "417564696F",
+        "647370",
+        "7661726D6F6E6F385F732E647370"
+      ],
+      "path_raw_hex": "53797374656D2F417564696F2F6473702F7661726D6F6E6F385F732E647370",
+      "record_data_offset": 146868,
+      "record_file_offset": 146868,
+      "record_size": 72,
+      "start_block": 347,
+      "type": 1685286944,
+      "unique_identifier": 87
+    },
+    {
+      "avatar_list": [
+        72
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Daemons",
+      "filename_raw_hex": "4461656D6F6E7300000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Daemons",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Daemons",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4461656D6F6E73"
+      ],
+      "path_raw_hex": "53797374656D2F4461656D6F6E73",
+      "record_data_offset": 137308,
+      "record_file_offset": 137308,
+      "record_size": 72,
+      "start_block": 72,
+      "type": 711223666,
+      "unique_identifier": 88
+    },
+    {
+      "avatar_list": [
+        348
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1,
+      "filename": "junk",
+      "filename_raw_hex": "6A756E6B00000000000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Daemons/junk",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Daemons/junk",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4461656D6F6E73",
+        "6A756E6B"
+      ],
+      "path_raw_hex": "53797374656D2F4461656D6F6E732F6A756E6B",
+      "record_data_offset": 147476,
+      "record_file_offset": 147476,
+      "record_size": 72,
+      "start_block": 348,
+      "type": 0,
+      "unique_identifier": 89
+    },
+    {
+      "avatar_list": [
+        73
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Devices",
+      "filename_raw_hex": "4465766963657300000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Devices",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Devices",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573"
+      ],
+      "path_raw_hex": "53797374656D2F44657669636573",
+      "record_data_offset": 137380,
+      "record_file_offset": 137380,
+      "record_size": 72,
+      "start_block": 73,
+      "type": 711223666,
+      "unique_identifier": 90
+    },
+    {
+      "avatar_list": [
+        74
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "FMV",
+      "filename_raw_hex": "464D560000000000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Devices/FMV",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Devices/FMV",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "464D56"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F464D56",
+      "record_data_offset": 149524,
+      "record_file_offset": 149524,
+      "record_size": 72,
+      "start_block": 74,
+      "type": 711223666,
+      "unique_identifier": 91
+    },
+    {
+      "avatar_list": [
+        349
+      ],
+      "block_count": 11,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 20564,
+      "filename": "CL45016Bit.UCode",
+      "filename_raw_hex": "434C34353031364269742E55436F646500000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Devices/FMV/CL45016Bit.UCode",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Devices/FMV/CL45016Bit.UCode",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "464D56",
+        "434C34353031364269742E55436F6465"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F464D562F434C34353031364269742E55436F6465",
+      "record_data_offset": 151572,
+      "record_file_offset": 151572,
+      "record_size": 72,
+      "start_block": 349,
+      "type": 1430482788,
+      "unique_identifier": 92
+    },
+    {
+      "avatar_list": [
+        360
+      ],
+      "block_count": 11,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 20528,
+      "filename": "CL45024Bit.UCode",
+      "filename_raw_hex": "434C34353032344269742E55436F646500000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Devices/FMV/CL45024Bit.UCode",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Devices/FMV/CL45024Bit.UCode",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "464D56",
+        "434C34353032344269742E55436F6465"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F464D562F434C34353032344269742E55436F6465",
+      "record_data_offset": 151644,
+      "record_file_offset": 151644,
+      "record_size": 72,
+      "start_block": 360,
+      "type": 1430482788,
+      "unique_identifier": 93
+    },
+    {
+      "avatar_list": [
+        371
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 244,
+      "filename": "CL450Boot.UCode",
+      "filename_raw_hex": "434C343530426F6F742E55436F64650000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Devices/FMV/CL450Boot.UCode",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Devices/FMV/CL450Boot.UCode",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "464D56",
+        "434C343530426F6F742E55436F6465"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F464D562F434C343530426F6F742E55436F6465",
+      "record_data_offset": 151716,
+      "record_file_offset": 151716,
+      "record_size": 72,
+      "start_block": 371,
+      "type": 1430482788,
+      "unique_identifier": 94
+    },
+    {
+      "avatar_list": [
+        372
+      ],
+      "block_count": 30,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 60952,
+      "filename": "FMVVIDEODEVICE.PRIVDEVICE",
+      "filename_raw_hex": "464D56564944454F4445564943452E5052495644455649434500000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Devices/FMVVIDEODEVICE.PRIVDEVICE",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Devices/FMVVIDEODEVICE.PRIVDEVICE",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "464D56564944454F4445564943452E50524956444556494345"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F464D56564944454F4445564943452E50524956444556494345",
+      "record_data_offset": 149596,
+      "record_file_offset": 149596,
+      "record_size": 72,
+      "start_block": 372,
+      "type": 1347570006,
+      "unique_identifier": 95
+    },
+    {
+      "avatar_list": [
+        402
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2404,
+      "filename": "ns.privdevice",
+      "filename_raw_hex": "6E732E7072697664657669636500000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Devices/ns.privdevice",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Devices/ns.privdevice",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44657669636573",
+        "6E732E70726976646576696365"
+      ],
+      "path_raw_hex": "53797374656D2F446576696365732F6E732E70726976646576696365",
+      "record_data_offset": 149668,
+      "record_file_offset": 149668,
+      "record_size": 72,
+      "start_block": 402,
+      "type": 1886546294,
+      "unique_identifier": 96
+    },
+    {
+      "avatar_list": [
+        75
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Drivers",
+      "filename_raw_hex": "4472697665727300000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Drivers",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Drivers",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273"
+      ],
+      "path_raw_hex": "53797374656D2F44726976657273",
+      "record_data_offset": 137452,
+      "record_file_offset": 137452,
+      "record_size": 72,
+      "start_block": 75,
+      "type": 711223666,
+      "unique_identifier": 97
+    },
+    {
+      "avatar_list": [
+        404
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1588,
+      "filename": "CPORT1.ROM",
+      "filename_raw_hex": "43504F5254312E524F4D00000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/CPORT1.ROM",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/CPORT1.ROM",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "43504F5254312E524F4D"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F43504F5254312E524F4D",
+      "record_data_offset": 153620,
+      "record_file_offset": 153620,
+      "record_size": 72,
+      "start_block": 404,
+      "type": 1380928800,
+      "unique_identifier": 98
+    },
+    {
+      "avatar_list": [
+        405
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1084,
+      "filename": "CPORT41.ROM",
+      "filename_raw_hex": "43504F525434312E524F4D000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/CPORT41.ROM",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/CPORT41.ROM",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "43504F525434312E524F4D"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F43504F525434312E524F4D",
+      "record_data_offset": 153692,
+      "record_file_offset": 153692,
+      "record_size": 72,
+      "start_block": 405,
+      "type": 1380928800,
+      "unique_identifier": 99
+    },
+    {
+      "avatar_list": [
+        406
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1444,
+      "filename": "CPORT49.ROM",
+      "filename_raw_hex": "43504F525434392E524F4D000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/CPORT49.ROM",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/CPORT49.ROM",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "43504F525434392E524F4D"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F43504F525434392E524F4D",
+      "record_data_offset": 153764,
+      "record_file_offset": 153764,
+      "record_size": 72,
+      "start_block": 406,
+      "type": 1380928800,
+      "unique_identifier": 100
+    },
+    {
+      "avatar_list": [
+        407
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1512,
+      "filename": "CPORT4D.ROM",
+      "filename_raw_hex": "43504F525434442E524F4D000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/CPORT4D.ROM",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/CPORT4D.ROM",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "43504F525434442E524F4D"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F43504F525434442E524F4D",
+      "record_data_offset": 153836,
+      "record_file_offset": 153836,
+      "record_size": 72,
+      "start_block": 407,
+      "type": 1380928800,
+      "unique_identifier": 101
+    },
+    {
+      "avatar_list": [
+        76
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "LANGUAGES",
+      "filename_raw_hex": "4C414E4755414745530000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E475541474553",
+      "record_data_offset": 153908,
+      "record_file_offset": 153908,
+      "record_size": 72,
+      "start_block": 76,
+      "type": 711223666,
+      "unique_identifier": 102
+    },
+    {
+      "avatar_list": [
+        408
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2584,
+      "filename": "da.language",
+      "filename_raw_hex": "64612E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/da.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/da.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "64612E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F64612E6C616E6775616765",
+      "record_data_offset": 155668,
+      "record_file_offset": 155668,
+      "record_size": 72,
+      "start_block": 408,
+      "type": 1818324583,
+      "unique_identifier": 103
+    },
+    {
+      "avatar_list": [
+        410
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1876,
+      "filename": "de.language",
+      "filename_raw_hex": "64652E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/de.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/de.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "64652E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F64652E6C616E6775616765",
+      "record_data_offset": 155740,
+      "record_file_offset": 155740,
+      "record_size": 72,
+      "start_block": 410,
+      "type": 1818324583,
+      "unique_identifier": 104
+    },
+    {
+      "avatar_list": [
+        411
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 3012,
+      "filename": "es.language",
+      "filename_raw_hex": "65732E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/es.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/es.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "65732E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F65732E6C616E6775616765",
+      "record_data_offset": 155812,
+      "record_file_offset": 155812,
+      "record_size": 72,
+      "start_block": 411,
+      "type": 1818324583,
+      "unique_identifier": 105
+    },
+    {
+      "avatar_list": [
+        413
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1876,
+      "filename": "fr.language",
+      "filename_raw_hex": "66722E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/fr.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/fr.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "66722E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F66722E6C616E6775616765",
+      "record_data_offset": 155884,
+      "record_file_offset": 155884,
+      "record_size": 72,
+      "start_block": 413,
+      "type": 1818324583,
+      "unique_identifier": 106
+    },
+    {
+      "avatar_list": [
+        414
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1880,
+      "filename": "it.language",
+      "filename_raw_hex": "69742E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/it.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/it.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "69742E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F69742E6C616E6775616765",
+      "record_data_offset": 155956,
+      "record_file_offset": 155956,
+      "record_size": 72,
+      "start_block": 414,
+      "type": 1818324583,
+      "unique_identifier": 107
+    },
+    {
+      "avatar_list": [
+        415
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 4408,
+      "filename": "ja.language",
+      "filename_raw_hex": "6A612E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/ja.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/ja.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "6A612E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F6A612E6C616E6775616765",
+      "record_data_offset": 156028,
+      "record_file_offset": 156028,
+      "record_size": 72,
+      "start_block": 415,
+      "type": 1818324583,
+      "unique_identifier": 108
+    },
+    {
+      "avatar_list": [
+        418
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1880,
+      "filename": "nl.language",
+      "filename_raw_hex": "6E6C2E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/nl.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/nl.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "6E6C2E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F6E6C2E6C616E6775616765",
+      "record_data_offset": 156100,
+      "record_file_offset": 156100,
+      "record_size": 72,
+      "start_block": 418,
+      "type": 1818324583,
+      "unique_identifier": 109
+    },
+    {
+      "avatar_list": [
+        419
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1904,
+      "filename": "pt.language",
+      "filename_raw_hex": "70742E6C616E6775616765000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Drivers/LANGUAGES/pt.language",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/LANGUAGES/pt.language",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "4C414E475541474553",
+        "70742E6C616E6775616765"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F4C414E4755414745532F70742E6C616E6775616765",
+      "record_data_offset": 156172,
+      "record_file_offset": 156172,
+      "record_size": 72,
+      "start_block": 419,
+      "type": 1818324583,
+      "unique_identifier": 110
+    },
+    {
+      "avatar_list": [
+        420
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 7664,
+      "filename": "StorageDriver",
+      "filename_raw_hex": "53746F7261676544726976657200000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Drivers/StorageDriver",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/StorageDriver",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "53746F72616765447269766572"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F53746F72616765447269766572",
+      "record_data_offset": 153980,
+      "record_file_offset": 153980,
+      "record_size": 72,
+      "start_block": 420,
+      "type": 0,
+      "unique_identifier": 111
+    },
+    {
+      "avatar_list": [
+        424
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 7244,
+      "filename": "ode",
+      "filename_raw_hex": "6F64650000000000000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Drivers/ode",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Drivers/ode",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "44726976657273",
+        "6F6465"
+      ],
+      "path_raw_hex": "53797374656D2F447269766572732F6F6465",
+      "record_data_offset": 154052,
+      "record_file_offset": 154052,
+      "record_size": 72,
+      "start_block": 424,
+      "type": 0,
+      "unique_identifier": 112
+    },
+    {
+      "avatar_list": [
+        77
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Folios",
+      "filename_raw_hex": "466F6C696F730000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Folios",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Folios",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F73",
+      "record_data_offset": 137524,
+      "record_file_offset": 137524,
+      "record_size": 72,
+      "start_block": 77,
+      "type": 711223666,
+      "unique_identifier": 113
+    },
+    {
+      "avatar_list": [
+        428
+      ],
+      "block_count": 20,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 39988,
+      "filename": "AUDIO.PRIVFOLIO",
+      "filename_raw_hex": "415544494F2E50524956464F4C494F0000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/AUDIO.PRIVFOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/AUDIO.PRIVFOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "415544494F2E50524956464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F415544494F2E50524956464F4C494F",
+      "record_data_offset": 157716,
+      "record_file_offset": 157716,
+      "record_size": 72,
+      "start_block": 428,
+      "type": 1347570006,
+      "unique_identifier": 114
+    },
+    {
+      "avatar_list": [
+        448
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 6744,
+      "filename": "COMPRESSION.FOLIO",
+      "filename_raw_hex": "434F4D5052455353494F4E2E464F4C494F000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/COMPRESSION.FOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/COMPRESSION.FOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "434F4D5052455353494F4E2E464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F434F4D5052455353494F4E2E464F4C494F",
+      "record_data_offset": 157788,
+      "record_file_offset": 157788,
+      "record_size": 72,
+      "start_block": 448,
+      "type": 1179601993,
+      "unique_identifier": 115
+    },
+    {
+      "avatar_list": [
+        452
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 5020,
+      "filename": "DEBUGGER.PRIVFOLIO",
+      "filename_raw_hex": "44454255474745522E50524956464F4C494F0000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/DEBUGGER.PRIVFOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/DEBUGGER.PRIVFOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "44454255474745522E50524956464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F44454255474745522E50524956464F4C494F",
+      "record_data_offset": 157860,
+      "record_file_offset": 157860,
+      "record_size": 72,
+      "start_block": 452,
+      "type": 1347570006,
+      "unique_identifier": 116
+    },
+    {
+      "avatar_list": [
+        455
+      ],
+      "block_count": 14,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 28036,
+      "filename": "GRAPHICS.PRIVFOLIO",
+      "filename_raw_hex": "47524150484943532E50524956464F4C494F0000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/GRAPHICS.PRIVFOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/GRAPHICS.PRIVFOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "47524150484943532E50524956464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F47524150484943532E50524956464F4C494F",
+      "record_data_offset": 157932,
+      "record_file_offset": 157932,
+      "record_size": 72,
+      "start_block": 455,
+      "type": 1347570006,
+      "unique_identifier": 117
+    },
+    {
+      "avatar_list": [
+        78
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "INTERNATIONAL",
+      "filename_raw_hex": "494E5445524E4154494F4E414C00000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Folios/INTERNATIONAL",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Folios/INTERNATIONAL",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "494E5445524E4154494F4E414C"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F494E5445524E4154494F4E414C",
+      "record_data_offset": 158004,
+      "record_file_offset": 158004,
+      "record_size": 72,
+      "start_block": 78,
+      "type": 711223666,
+      "unique_identifier": 118
+    },
+    {
+      "avatar_list": [
+        469
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 6480,
+      "filename": "CountryDatabase",
+      "filename_raw_hex": "436F756E74727944617461626173650000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Folios/INTERNATIONAL/CountryDatabase",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/INTERNATIONAL/CountryDatabase",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "494E5445524E4154494F4E414C",
+        "436F756E7472794461746162617365"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F494E5445524E4154494F4E414C2F436F756E7472794461746162617365",
+      "record_data_offset": 159764,
+      "record_file_offset": 159764,
+      "record_size": 72,
+      "start_block": 469,
+      "type": 0,
+      "unique_identifier": 119
+    },
+    {
+      "avatar_list": [
+        473
+      ],
+      "block_count": 6,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 11600,
+      "filename": "INTERNATIONAL.PRIVFOLIO",
+      "filename_raw_hex": "494E5445524E4154494F4E414C2E50524956464F4C494F000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/INTERNATIONAL.PRIVFOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/INTERNATIONAL.PRIVFOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "494E5445524E4154494F4E414C2E50524956464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F494E5445524E4154494F4E414C2E50524956464F4C494F",
+      "record_data_offset": 158076,
+      "record_file_offset": 158076,
+      "record_size": 72,
+      "start_block": 473,
+      "type": 1347570006,
+      "unique_identifier": 120
+    },
+    {
+      "avatar_list": [
+        479
+      ],
+      "block_count": 24,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 48868,
+      "filename": "JSTRING.FOLIO",
+      "filename_raw_hex": "4A535452494E472E464F4C494F00000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Folios/JSTRING.FOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/JSTRING.FOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "4A535452494E472E464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F4A535452494E472E464F4C494F",
+      "record_data_offset": 158148,
+      "record_file_offset": 158148,
+      "record_size": 72,
+      "start_block": 479,
+      "type": 1179601993,
+      "unique_identifier": 121
+    },
+    {
+      "avatar_list": [
+        503
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 7936,
+      "filename": "OPERAMATH.PRIVFOLIO",
+      "filename_raw_hex": "4F504552414D4154482E50524956464F4C494F00000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Folios/OPERAMATH.PRIVFOLIO",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Folios/OPERAMATH.PRIVFOLIO",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "466F6C696F73",
+        "4F504552414D4154482E50524956464F4C494F"
+      ],
+      "path_raw_hex": "53797374656D2F466F6C696F732F4F504552414D4154482E50524956464F4C494F",
+      "record_data_offset": 158220,
+      "record_file_offset": 158220,
+      "record_size": 72,
+      "start_block": 503,
+      "type": 1347570006,
+      "unique_identifier": 122
+    },
+    {
+      "avatar_list": [
+        79
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Kernel",
+      "filename_raw_hex": "4B65726E656C0000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Kernel",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Kernel",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4B65726E656C"
+      ],
+      "path_raw_hex": "53797374656D2F4B65726E656C",
+      "record_data_offset": 137596,
+      "record_file_offset": 137596,
+      "record_size": 72,
+      "start_block": 79,
+      "type": 711223666,
+      "unique_identifier": 123
+    },
+    {
+      "avatar_list": [
+        507
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 8192,
+      "filename": "_boot_code",
+      "filename_raw_hex": "5F626F6F745F636F646500000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Kernel/_boot_code",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Kernel/_boot_code",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4B65726E656C",
+        "5F626F6F745F636F6465"
+      ],
+      "path_raw_hex": "53797374656D2F4B65726E656C2F5F626F6F745F636F6465",
+      "record_data_offset": 161812,
+      "record_file_offset": 161812,
+      "record_size": 72,
+      "start_block": 507,
+      "type": 0,
+      "unique_identifier": 124
+    },
+    {
+      "avatar_list": [
+        2
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 5996,
+      "filename": "boot_code",
+      "filename_raw_hex": "626F6F745F636F64650000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Kernel/boot_code",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Kernel/boot_code",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4B65726E656C",
+        "626F6F745F636F6465"
+      ],
+      "path_raw_hex": "53797374656D2F4B65726E656C2F626F6F745F636F6465",
+      "record_data_offset": 161884,
+      "record_file_offset": 161884,
+      "record_size": 72,
+      "start_block": 2,
+      "type": 0,
+      "unique_identifier": 125
+    },
+    {
+      "avatar_list": [
+        64
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2908,
+      "filename": "misc_code",
+      "filename_raw_hex": "6D6973635F636F64650000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Kernel/misc_code",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Kernel/misc_code",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4B65726E656C",
+        "6D6973635F636F6465"
+      ],
+      "path_raw_hex": "53797374656D2F4B65726E656C2F6D6973635F636F6465",
+      "record_data_offset": 161956,
+      "record_file_offset": 161956,
+      "record_size": 72,
+      "start_block": 64,
+      "type": 0,
+      "unique_identifier": 126
+    },
+    {
+      "avatar_list": [
+        5
+      ],
+      "block_count": 59,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 120800,
+      "filename": "os_code",
+      "filename_raw_hex": "6F735F636F646500000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Kernel/os_code",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Kernel/os_code",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "4B65726E656C",
+        "6F735F636F6465"
+      ],
+      "path_raw_hex": "53797374656D2F4B65726E656C2F6F735F636F6465",
+      "record_data_offset": 162028,
+      "record_file_offset": 162028,
+      "record_size": 72,
+      "start_block": 5,
+      "type": 0,
+      "unique_identifier": 127
+    },
+    {
+      "avatar_list": [
+        80
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Programs",
+      "filename_raw_hex": "50726F6772616D73000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Programs",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Programs",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D73",
+      "record_data_offset": 137668,
+      "record_file_offset": 137668,
+      "record_size": 72,
+      "start_block": 80,
+      "type": 711223666,
+      "unique_identifier": 128
+    },
+    {
+      "avatar_list": [
+        511
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 4544,
+      "filename": "COPY",
+      "filename_raw_hex": "434F505900000000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/COPY",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/COPY",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "434F5059"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F434F5059",
+      "record_data_offset": 163860,
+      "record_file_offset": 163860,
+      "record_size": 72,
+      "start_block": 511,
+      "type": 0,
+      "unique_identifier": 129
+    },
+    {
+      "avatar_list": [
+        514
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2624,
+      "filename": "DELETE",
+      "filename_raw_hex": "44454C4554450000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/DELETE",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/DELETE",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "44454C455445"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F44454C455445",
+      "record_data_offset": 163932,
+      "record_file_offset": 163932,
+      "record_size": 72,
+      "start_block": 514,
+      "type": 0,
+      "unique_identifier": 130
+    },
+    {
+      "avatar_list": [
+        516
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2640,
+      "filename": "DISMOUNT",
+      "filename_raw_hex": "4449534D4F554E54000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/DISMOUNT",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/DISMOUNT",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "4449534D4F554E54"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F4449534D4F554E54",
+      "record_data_offset": 164004,
+      "record_file_offset": 164004,
+      "record_size": 72,
+      "start_block": 516,
+      "type": 0,
+      "unique_identifier": 131
+    },
+    {
+      "avatar_list": [
+        518
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 5840,
+      "filename": "FORMAT",
+      "filename_raw_hex": "464F524D41540000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/FORMAT",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/FORMAT",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "464F524D4154"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F464F524D4154",
+      "record_data_offset": 164076,
+      "record_file_offset": 164076,
+      "record_size": 72,
+      "start_block": 518,
+      "type": 0,
+      "unique_identifier": 132
+    },
+    {
+      "avatar_list": [
+        521
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 1028,
+      "filename": "FSCHECK",
+      "filename_raw_hex": "4653434845434B00000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/FSCHECK",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/FSCHECK",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "4653434845434B"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F4653434845434B",
+      "record_data_offset": 164148,
+      "record_file_offset": 164148,
+      "record_size": 72,
+      "start_block": 521,
+      "type": 0,
+      "unique_identifier": 133
+    },
+    {
+      "avatar_list": [
+        522
+      ],
+      "block_count": 12,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 23088,
+      "filename": "LMADM",
+      "filename_raw_hex": "4C4D41444D000000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/LMADM",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/LMADM",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "4C4D41444D"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F4C4D41444D",
+      "record_data_offset": 164220,
+      "record_file_offset": 164220,
+      "record_size": 72,
+      "start_block": 522,
+      "type": 0,
+      "unique_identifier": 134
+    },
+    {
+      "avatar_list": [
+        534
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 3288,
+      "filename": "LS",
+      "filename_raw_hex": "4C53000000000000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/LS",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/LS",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "4C53"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F4C53",
+      "record_data_offset": 164292,
+      "record_file_offset": 164292,
+      "record_size": 72,
+      "start_block": 534,
+      "type": 0,
+      "unique_identifier": 135
+    },
+    {
+      "avatar_list": [
+        536
+      ],
+      "block_count": 2,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 3716,
+      "filename": "MOUNT",
+      "filename_raw_hex": "4D4F554E54000000000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Programs/MOUNT",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/MOUNT",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "4D4F554E54"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F4D4F554E54",
+      "record_data_offset": 164364,
+      "record_file_offset": 164364,
+      "record_size": 72,
+      "start_block": 536,
+      "type": 0,
+      "unique_identifier": 136
+    },
+    {
+      "avatar_list": [
+        538
+      ],
+      "block_count": 6,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 12004,
+      "filename": "sysload",
+      "filename_raw_hex": "7379736C6F616400000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Programs/sysload",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Programs/sysload",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "50726F6772616D73",
+        "7379736C6F6164"
+      ],
+      "path_raw_hex": "53797374656D2F50726F6772616D732F7379736C6F6164",
+      "record_data_offset": 164436,
+      "record_file_offset": 164436,
+      "record_size": 72,
+      "start_block": 538,
+      "type": 0,
+      "unique_identifier": 137
+    },
+    {
+      "avatar_list": [
+        81
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Scripts",
+      "filename_raw_hex": "5363726970747300000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "System/Scripts",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Scripts",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "53637269707473"
+      ],
+      "path_raw_hex": "53797374656D2F53637269707473",
+      "record_data_offset": 137740,
+      "record_file_offset": 137740,
+      "record_size": 72,
+      "start_block": 81,
+      "type": 711223666,
+      "unique_identifier": 138
+    },
+    {
+      "avatar_list": [
+        544
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 659,
+      "filename": "STARTOPERA",
+      "filename_raw_hex": "53544152544F5045524100000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Scripts/STARTOPERA",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Scripts/STARTOPERA",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "53637269707473",
+        "53544152544F50455241"
+      ],
+      "path_raw_hex": "53797374656D2F536372697074732F53544152544F50455241",
+      "record_data_offset": 165908,
+      "record_file_offset": 165908,
+      "record_size": 72,
+      "start_block": 544,
+      "type": 0,
+      "unique_identifier": 139
+    },
+    {
+      "avatar_list": [
+        82
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "Tasks",
+      "filename_raw_hex": "5461736B73000000000000000000000000000000000000000000000000000000",
+      "flags": 3221225479,
+      "gap": 0,
+      "host_path": "System/Tasks",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "System/Tasks",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "5461736B73"
+      ],
+      "path_raw_hex": "53797374656D2F5461736B73",
+      "record_data_offset": 137812,
+      "record_file_offset": 137812,
+      "record_size": 72,
+      "start_block": 82,
+      "type": 711223666,
+      "unique_identifier": 140
+    },
+    {
+      "avatar_list": [
+        545
+      ],
+      "block_count": 8,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 16160,
+      "filename": "eventbroker",
+      "filename_raw_hex": "6576656E7462726F6B6572000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "System/Tasks/eventbroker",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Tasks/eventbroker",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "5461736B73",
+        "6576656E7462726F6B6572"
+      ],
+      "path_raw_hex": "53797374656D2F5461736B732F6576656E7462726F6B6572",
+      "record_data_offset": 167956,
+      "record_file_offset": 167956,
+      "record_size": 72,
+      "start_block": 545,
+      "type": 0,
+      "unique_identifier": 141
+    },
+    {
+      "avatar_list": [
+        553
+      ],
+      "block_count": 4,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 7484,
+      "filename": "shell",
+      "filename_raw_hex": "7368656C6C000000000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "System/Tasks/shell",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "System/Tasks/shell",
+      "path_components_raw_hex": [
+        "53797374656D",
+        "5461736B73",
+        "7368656C6C"
+      ],
+      "path_raw_hex": "53797374656D2F5461736B732F7368656C6C",
+      "record_data_offset": 168028,
+      "record_file_offset": 168028,
+      "record_size": 72,
+      "start_block": 553,
+      "type": 0,
+      "unique_identifier": 142
+    },
+    {
+      "avatar_list": [
+        83
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 2048,
+      "filename": "assets",
+      "filename_raw_hex": "6173736574730000000000000000000000000000000000000000000000000000",
+      "flags": 7,
+      "gap": 0,
+      "host_path": "assets",
+      "kind": "directory",
+      "last_avatar_index": 0,
+      "path": "assets",
+      "path_components_raw_hex": [
+        "617373657473"
+      ],
+      "path_raw_hex": "617373657473",
+      "record_data_offset": 135692,
+      "record_file_offset": 135692,
+      "record_size": 72,
+      "start_block": 83,
+      "type": 711223666,
+      "unique_identifier": 143
+    },
+    {
+      "avatar_list": [
+        557
+      ],
+      "block_count": 8,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 16000,
+      "filename": "alert.cel",
+      "filename_raw_hex": "616C6572742E63656C0000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/alert.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/alert.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "616C6572742E63656C"
+      ],
+      "path_raw_hex": "6173736574732F616C6572742E63656C",
+      "record_data_offset": 170004,
+      "record_file_offset": 170004,
+      "record_size": 72,
+      "start_block": 557,
+      "type": 1667591200,
+      "unique_identifier": 144
+    },
+    {
+      "avatar_list": [
+        565
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 168,
+      "filename": "background.cel",
+      "filename_raw_hex": "6261636B67726F756E642E63656C000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/background.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/background.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "6261636B67726F756E642E63656C"
+      ],
+      "path_raw_hex": "6173736574732F6261636B67726F756E642E63656C",
+      "record_data_offset": 170076,
+      "record_file_offset": 170076,
+      "record_size": 72,
+      "start_block": 565,
+      "type": 1667591200,
+      "unique_identifier": 145
+    },
+    {
+      "avatar_list": [
+        566
+      ],
+      "block_count": 18,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 35164,
+      "filename": "help.cel",
+      "filename_raw_hex": "68656C702E63656C000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/help.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/help.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "68656C702E63656C"
+      ],
+      "path_raw_hex": "6173736574732F68656C702E63656C",
+      "record_data_offset": 170148,
+      "record_file_offset": 170148,
+      "record_size": 72,
+      "start_block": 566,
+      "type": 1667591200,
+      "unique_identifier": 146
+    },
+    {
+      "avatar_list": [
+        584
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 168,
+      "filename": "highlight.cel",
+      "filename_raw_hex": "686967686C696768742E63656C00000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/highlight.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/highlight.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "686967686C696768742E63656C"
+      ],
+      "path_raw_hex": "6173736574732F686967686C696768742E63656C",
+      "record_data_offset": 170220,
+      "record_file_offset": 170220,
+      "record_size": 72,
+      "start_block": 584,
+      "type": 1667591200,
+      "unique_identifier": 147
+    },
+    {
+      "avatar_list": [
+        585
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 4360,
+      "filename": "list.cel",
+      "filename_raw_hex": "6C6973742E63656C000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/list.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/list.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "6C6973742E63656C"
+      ],
+      "path_raw_hex": "6173736574732F6C6973742E63656C",
+      "record_data_offset": 170292,
+      "record_file_offset": 170292,
+      "record_size": 72,
+      "start_block": 585,
+      "type": 1667591200,
+      "unique_identifier": 148
+    },
+    {
+      "avatar_list": [
+        588
+      ],
+      "block_count": 24,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 48400,
+      "filename": "logo.img",
+      "filename_raw_hex": "6C6F676F2E696D67000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/logo.img",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/logo.img",
+      "path_components_raw_hex": [
+        "617373657473",
+        "6C6F676F2E696D67"
+      ],
+      "path_raw_hex": "6173736574732F6C6F676F2E696D67",
+      "record_data_offset": 170364,
+      "record_file_offset": 170364,
+      "record_size": 72,
+      "start_block": 588,
+      "type": 1768777504,
+      "unique_identifier": 149
+    },
+    {
+      "avatar_list": [
+        612
+      ],
+      "block_count": 6,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 11108,
+      "filename": "options.cel",
+      "filename_raw_hex": "6F7074696F6E732E63656C000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/options.cel",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/options.cel",
+      "path_components_raw_hex": [
+        "617373657473",
+        "6F7074696F6E732E63656C"
+      ],
+      "path_raw_hex": "6173736574732F6F7074696F6E732E63656C",
+      "record_data_offset": 170436,
+      "record_file_offset": 170436,
+      "record_size": 72,
+      "start_block": 612,
+      "type": 1667591200,
+      "unique_identifier": 150
+    },
+    {
+      "avatar_list": [
+        618
+      ],
+      "block_count": 3,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 4528,
+      "filename": "sans_serif_14.font",
+      "filename_raw_hex": "73616E735F73657269665F31342E666F6E740000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "assets/sans_serif_14.font",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/sans_serif_14.font",
+      "path_components_raw_hex": [
+        "617373657473",
+        "73616E735F73657269665F31342E666F6E74"
+      ],
+      "path_raw_hex": "6173736574732F73616E735F73657269665F31342E666F6E74",
+      "record_data_offset": 170508,
+      "record_file_offset": 170508,
+      "record_size": 72,
+      "start_block": 618,
+      "type": 1718578804,
+      "unique_identifier": 151
+    },
+    {
+      "avatar_list": [
+        621
+      ],
+      "block_count": 15,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 28860,
+      "filename": "storagetuner",
+      "filename_raw_hex": "73746F7261676574756E65720000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "assets/storagetuner",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "assets/storagetuner",
+      "path_components_raw_hex": [
+        "617373657473",
+        "73746F7261676574756E6572"
+      ],
+      "path_raw_hex": "6173736574732F73746F7261676574756E6572",
+      "record_data_offset": 170580,
+      "record_file_offset": 170580,
+      "record_size": 72,
+      "start_block": 621,
+      "type": 0,
+      "unique_identifier": 152
+    },
+    {
+      "avatar_list": [
+        1
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 224,
+      "filename": "rom_tags",
+      "filename_raw_hex": "726F6D5F74616773000000000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "rom_tags",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "rom_tags",
+      "path_components_raw_hex": [
+        "726F6D5F74616773"
+      ],
+      "path_raw_hex": "726F6D5F74616773",
+      "record_data_offset": 135764,
+      "record_file_offset": 135764,
+      "record_size": 72,
+      "start_block": 1,
+      "type": 0,
+      "unique_identifier": 153
+    },
+    {
+      "avatar_list": [
+        636
+      ],
+      "block_count": 1,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 0,
+      "filename": "signatures",
+      "filename_raw_hex": "7369676E61747572657300000000000000000000000000000000000000000000",
+      "flags": 2,
+      "gap": 0,
+      "host_path": "signatures",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "signatures",
+      "path_components_raw_hex": [
+        "7369676E617475726573"
+      ],
+      "path_raw_hex": "7369676E617475726573",
+      "record_data_offset": 135836,
+      "record_file_offset": 135836,
+      "record_size": 72,
+      "start_block": 636,
+      "type": 0,
+      "unique_identifier": 154
+    },
+    {
+      "avatar_list": [
+        1063
+      ],
+      "block_count": 8,
+      "block_size": 2048,
+      "burst": 0,
+      "byte_count": 14344,
+      "filename": "LaunchMe",
+      "filename_raw_hex": "4C61756E63684D65000000000000000000000000000000000000000000000000",
+      "flags": 3221225474,
+      "gap": 0,
+      "host_path": "LaunchMe",
+      "kind": "file",
+      "last_avatar_index": 0,
+      "path": "LaunchMe",
+      "path_components_raw_hex": [
+        "4C61756E63684D65"
+      ],
+      "path_raw_hex": "4C61756E63684D65",
+      "record_data_offset": 135908,
+      "record_file_offset": 135908,
+      "record_size": 72,
+      "start_block": 1063,
+      "type": 0,
+      "unique_identifier": 155
+    }
+  ],
+  "format": "3dt-operafs-layout",
+  "image": {
+    "container": "iso2048",
+    "data_start_offset": 0,
+    "device_block_data_size": 2048,
+    "device_block_footer": 0,
+    "device_block_header": 0,
+    "device_block_size": 2048,
+    "disc_label_block": 0,
+    "file_size": 2410496,
+    "romtags_block": 1
+  },
+  "rom_tags": [
+    {
+      "flags": 0,
+      "offset": 1,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 5,
+      "size": 5996,
+      "sub_systype": 15,
+      "type": 13,
+      "type_name": "NEWKNEWNEWGNUBOOT",
+      "type_specific": 0,
+      "version": 2
+    },
+    {
+      "flags": 0,
+      "offset": 4,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 225,
+      "size": 120800,
+      "sub_systype": 15,
+      "type": 7,
+      "type_name": "OS",
+      "type_specific": 0,
+      "version": 24
+    },
+    {
+      "flags": 0,
+      "offset": 3706348229,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 0,
+      "size": 0,
+      "sub_systype": 15,
+      "type": 12,
+      "type_name": "BILLSTUFF",
+      "type_specific": 0,
+      "version": 0
+    },
+    {
+      "flags": 0,
+      "offset": 1063,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 0,
+      "size": 8,
+      "sub_systype": 15,
+      "type": 2,
+      "type_name": "BLOCKS_ALWAYS",
+      "type_specific": 0,
+      "version": 0
+    },
+    {
+      "flags": 0,
+      "offset": 63,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 0,
+      "size": 2908,
+      "sub_systype": 15,
+      "type": 16,
+      "type_name": "MISCCODE",
+      "type_specific": 0,
+      "version": 0
+    },
+    {
+      "flags": 0,
+      "offset": 84,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 0,
+      "size": 153688,
+      "sub_systype": 15,
+      "type": 20,
+      "type_name": "APPSPLASH",
+      "type_specific": 0,
+      "version": 0
+    },
+    {
+      "flags": 0,
+      "offset": 635,
+      "reserved1": 0,
+      "reserved2": 0,
+      "reserved3": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revision": 0,
+      "size": 0,
+      "sub_systype": 15,
+      "type": 5,
+      "type_name": "SIGNATURE_BLOCK",
+      "type_specific": 0,
+      "version": 0
+    }
+  ],
+  "version": 2
+}
