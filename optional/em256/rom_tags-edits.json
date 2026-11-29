@@ -1,0 +1,66 @@
+{
+  "source_sha256": "9bff9531154468c125a680abc2ab05debfde16d7d704da2248afa1dbf600c1cb",
+  "size": 224,
+  "edits": [
+    {
+      "offset": 46,
+      "old": 195,
+      "new": 215
+    },
+    {
+      "offset": 47,
+      "old": 64,
+      "new": 224
+    },
+    {
+      "offset": 72,
+      "old": 53,
+      "new": 220
+    },
+    {
+      "offset": 73,
+      "old": 174,
+      "new": 234
+    },
+    {
+      "offset": 74,
+      "old": 170,
+      "new": 98
+    },
+    {
+      "offset": 75,
+      "old": 132,
+      "new": 197
+    },
+    {
+      "offset": 106,
+      "old": 0,
+      "new": 4
+    },
+    {
+      "offset": 107,
+      "old": 159,
+      "new": 39
+    },
+    {
+      "offset": 111,
+      "old": 97,
+      "new": 8
+    },
+    {
+      "offset": 139,
+      "old": 61,
+      "new": 63
+    },
+    {
+      "offset": 171,
+      "old": 82,
+      "new": 84
+    },
+    {
+      "offset": 203,
+      "old": 115,
+      "new": 123
+    }
+  ]
+}
